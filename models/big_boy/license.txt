@@ -1,0 +1,11 @@
+Model Information:
+* title:	Ornstein
+* source:	https://sketchfab.com/3d-models/ornstein-6945be7b57874fc591e1121c3b9c7279
+* author:	moonblade777 (https://sketchfab.com/invaderkool)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Ornstein" (https://sketchfab.com/3d-models/ornstein-6945be7b57874fc591e1121c3b9c7279) by moonblade777 (https://sketchfab.com/invaderkool) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
